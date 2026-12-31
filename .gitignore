@@ -1,0 +1,26 @@
+# Unreal Engine - generated / machine-local
+Unreal/Kanshira/Intermediate/
+Unreal/Kanshira/Saved/
+Unreal/Kanshira/DerivedDataCache/
+Unreal/Kanshira/Binaries/
+Unreal/Kanshira/Build/
+Unreal/Kanshira/.vs/
+Unreal/Kanshira/*.sln
+Unreal/Kanshira/*.suo
+Unreal/Kanshira/*.VC.db
+Unreal/Kanshira/*.VC.opendb
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Editor / OS / temp files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*.docx
+*.tmp
+*.log
